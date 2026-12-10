@@ -1,0 +1,6 @@
+streamlit==1.35.0
+llama-cpp-python==0.3.38
+huggingface_hub==2.6.0
+requests==2.31.0
+beautifulsoup4==4.12.3
+duckduckgo_search==5.3.0
